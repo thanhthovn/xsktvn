@@ -1,0 +1,578 @@
+{
+  "regions": [
+    {
+      "key": "nam",
+      "name": "MIỀN NAM",
+      "stations": [
+        {
+          "name": "TP. HCM",
+          "code": "XSHCM - 12D7",
+          "prizes": [
+            {
+              "label": "Giải tám",
+              "numbers": [
+                "23"
+              ]
+            },
+            {
+              "label": "Giải bảy",
+              "numbers": [
+                "002"
+              ]
+            },
+            {
+              "label": "Giải sáu",
+              "numbers": [
+                "7401",
+                "3321",
+                "1644"
+              ]
+            },
+            {
+              "label": "Giải năm",
+              "numbers": [
+                "2871"
+              ]
+            },
+            {
+              "label": "Giải tư",
+              "numbers": [
+                "26617",
+                "91181",
+                "81435",
+                "93566",
+                "86759",
+                "88946",
+                "55425"
+              ]
+            },
+            {
+              "label": "Giải ba",
+              "numbers": [
+                "90788",
+                "77087"
+              ]
+            },
+            {
+              "label": "Giải nhì",
+              "numbers": [
+                "47966"
+              ]
+            },
+            {
+              "label": "Giải nhất",
+              "numbers": [
+                "26044"
+              ]
+            },
+            {
+              "label": "Giải ĐB",
+              "numbers": [
+                "439525"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Long An",
+          "code": "XSLA - 12K4",
+          "prizes": [
+            {
+              "label": "Giải tám",
+              "numbers": [
+                "51"
+              ]
+            },
+            {
+              "label": "Giải bảy",
+              "numbers": [
+                "577"
+              ]
+            },
+            {
+              "label": "Giải sáu",
+              "numbers": [
+                "2101",
+                "7107",
+                "7942"
+              ]
+            },
+            {
+              "label": "Giải năm",
+              "numbers": [
+                "1764"
+              ]
+            },
+            {
+              "label": "Giải tư",
+              "numbers": [
+                "61906",
+                "45903",
+                "50731",
+                "26359",
+                "92817",
+                "92764",
+                "94242"
+              ]
+            },
+            {
+              "label": "Giải ba",
+              "numbers": [
+                "61970",
+                "11082"
+              ]
+            },
+            {
+              "label": "Giải nhì",
+              "numbers": [
+                "98822"
+              ]
+            },
+            {
+              "label": "Giải nhất",
+              "numbers": [
+                "51917"
+              ]
+            },
+            {
+              "label": "Giải ĐB",
+              "numbers": [
+                "537345"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bình Phước",
+          "code": "XSBP - 12K4-N26",
+          "prizes": [
+            {
+              "label": "Giải tám",
+              "numbers": [
+                "79"
+              ]
+            },
+            {
+              "label": "Giải bảy",
+              "numbers": [
+                "445"
+              ]
+            },
+            {
+              "label": "Giải sáu",
+              "numbers": [
+                "6192",
+                "9412",
+                "0557"
+              ]
+            },
+            {
+              "label": "Giải năm",
+              "numbers": [
+                "2156"
+              ]
+            },
+            {
+              "label": "Giải tư",
+              "numbers": [
+                "09905",
+                "52607",
+                "85222",
+                "94156",
+                "83273",
+                "68479",
+                "29297"
+              ]
+            },
+            {
+              "label": "Giải ba",
+              "numbers": [
+                "44974",
+                "57251"
+              ]
+            },
+            {
+              "label": "Giải nhì",
+              "numbers": [
+                "20446"
+              ]
+            },
+            {
+              "label": "Giải nhất",
+              "numbers": [
+                "09667"
+              ]
+            },
+            {
+              "label": "Giải ĐB",
+              "numbers": [
+                "664730"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hậu Giang",
+          "code": "XSHG - K4T12",
+          "prizes": [
+            {
+              "label": "Giải tám",
+              "numbers": [
+                "37"
+              ]
+            },
+            {
+              "label": "Giải bảy",
+              "numbers": [
+                "348"
+              ]
+            },
+            {
+              "label": "Giải sáu",
+              "numbers": [
+                "2379",
+                "1550",
+                "8852"
+              ]
+            },
+            {
+              "label": "Giải năm",
+              "numbers": [
+                "1850"
+              ]
+            },
+            {
+              "label": "Giải tư",
+              "numbers": [
+                "65142",
+                "12170",
+                "23542",
+                "21993",
+                "65328",
+                "28462",
+                "38495"
+              ]
+            },
+            {
+              "label": "Giải ba",
+              "numbers": [
+                "94039",
+                "59110"
+              ]
+            },
+            {
+              "label": "Giải nhì",
+              "numbers": [
+                "51353"
+              ]
+            },
+            {
+              "label": "Giải nhất",
+              "numbers": [
+                "19301"
+              ]
+            },
+            {
+              "label": "Giải ĐB",
+              "numbers": [
+                "339761"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trung",
+      "name": "MIỀN TRUNG",
+      "stations": [
+        {
+          "name": "Đà Nẵng",
+          "code": "XSDNG",
+          "prizes": [
+            {
+              "label": "Giải tám",
+              "numbers": [
+                "84"
+              ]
+            },
+            {
+              "label": "Giải bảy",
+              "numbers": [
+                "651"
+              ]
+            },
+            {
+              "label": "Giải sáu",
+              "numbers": [
+                "0735",
+                "0254",
+                "9992"
+              ]
+            },
+            {
+              "label": "Giải năm",
+              "numbers": [
+                "3279"
+              ]
+            },
+            {
+              "label": "Giải tư",
+              "numbers": [
+                "21871",
+                "43675",
+                "40551",
+                "93170",
+                "70269",
+                "57466",
+                "04893"
+              ]
+            },
+            {
+              "label": "Giải ba",
+              "numbers": [
+                "00739",
+                "44755"
+              ]
+            },
+            {
+              "label": "Giải nhì",
+              "numbers": [
+                "72619"
+              ]
+            },
+            {
+              "label": "Giải nhất",
+              "numbers": [
+                "20575"
+              ]
+            },
+            {
+              "label": "Giải ĐB",
+              "numbers": [
+                "062482"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Quảng Ngãi",
+          "code": "XSQNG",
+          "prizes": [
+            {
+              "label": "Giải tám",
+              "numbers": [
+                "91"
+              ]
+            },
+            {
+              "label": "Giải bảy",
+              "numbers": [
+                "445"
+              ]
+            },
+            {
+              "label": "Giải sáu",
+              "numbers": [
+                "9500",
+                "1492",
+                "3655"
+              ]
+            },
+            {
+              "label": "Giải năm",
+              "numbers": [
+                "7409"
+              ]
+            },
+            {
+              "label": "Giải tư",
+              "numbers": [
+                "65703",
+                "70489",
+                "63996",
+                "82401",
+                "24424",
+                "40603",
+                "09804"
+              ]
+            },
+            {
+              "label": "Giải ba",
+              "numbers": [
+                "57875",
+                "48406"
+              ]
+            },
+            {
+              "label": "Giải nhì",
+              "numbers": [
+                "44443"
+              ]
+            },
+            {
+              "label": "Giải nhất",
+              "numbers": [
+                "35855"
+              ]
+            },
+            {
+              "label": "Giải ĐB",
+              "numbers": [
+                "100870"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Đắk Nông",
+          "code": "XSDNO",
+          "prizes": [
+            {
+              "label": "Giải tám",
+              "numbers": [
+                "14"
+              ]
+            },
+            {
+              "label": "Giải bảy",
+              "numbers": [
+                "467"
+              ]
+            },
+            {
+              "label": "Giải sáu",
+              "numbers": [
+                "4453",
+                "6251",
+                "0209"
+              ]
+            },
+            {
+              "label": "Giải năm",
+              "numbers": [
+                "3630"
+              ]
+            },
+            {
+              "label": "Giải tư",
+              "numbers": [
+                "52900",
+                "54371",
+                "01819",
+                "21304",
+                "60891",
+                "18675",
+                "41187"
+              ]
+            },
+            {
+              "label": "Giải ba",
+              "numbers": [
+                "42843",
+                "75631"
+              ]
+            },
+            {
+              "label": "Giải nhì",
+              "numbers": [
+                "47581"
+              ]
+            },
+            {
+              "label": "Giải nhất",
+              "numbers": [
+                "81438"
+              ]
+            },
+            {
+              "label": "Giải ĐB",
+              "numbers": [
+                "191352"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bac",
+      "name": "MIỀN BẮC",
+      "stations": [
+        {
+          "name": "Nam Định",
+          "code": "9NE-11NE-8NE-13NE-6NE-4NE",
+          "prizes": [
+            {
+              "label": "Giải ĐB",
+              "numbers": [
+                "89936"
+              ]
+            },
+            {
+              "label": "Giải nhất",
+              "numbers": [
+                "48963"
+              ]
+            },
+            {
+              "label": "Giải nhì",
+              "numbers": [
+                "39170",
+                "13702"
+              ]
+            },
+            {
+              "label": "Giải ba",
+              "numbers": [
+                "62363",
+                "96886",
+                "26756",
+                "05566",
+                "42899",
+                "77576"
+              ]
+            },
+            {
+              "label": "Giải tư",
+              "numbers": [
+                "8014",
+                "4060",
+                "2735",
+                "1451"
+              ]
+            },
+            {
+              "label": "Giải năm",
+              "numbers": [
+                "4553",
+                "6276",
+                "4978",
+                "2280",
+                "3150",
+                "3816"
+              ]
+            },
+            {
+              "label": "Giải sáu",
+              "numbers": [
+                "983",
+                "781",
+                "393"
+              ]
+            },
+            {
+              "label": "Giải bảy",
+              "numbers": [
+                "23",
+                "06",
+                "49",
+                "69"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
